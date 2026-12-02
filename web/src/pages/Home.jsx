@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { audiences, company, faq, hero, seoText, services, steps } from '../content.js';
 import Icon from '../components/Icon.jsx';
 import HeroIllustration from '../components/HeroIllustration.jsx';
-import { EstimateSection, Packages, SectionTitle } from '../components/Sections.jsx';
+import { EstimateSection, SectionTitle } from '../components/Sections.jsx';
 
 export default function Home() {
   return (
@@ -47,14 +47,6 @@ export default function Home() {
               </Link>
             ))}
           </div>
-        </div>
-      </section>
-
-      <section className="section section--tinted">
-        <div className="container">
-          <SectionTitle eyebrow="Цены" title="Комплексные работы"
-            subtitle="Окончательную стоимость называю после осмотра — она не меняется в процессе." />
-          <Packages />
         </div>
       </section>
 

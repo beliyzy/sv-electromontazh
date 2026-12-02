@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 
-import { company, packages } from '../content.js';
+import { company } from '../content.js';
 import Icon from './Icon.jsx';
 
 export function PageHero({ title, subtitle }) {
@@ -37,24 +37,6 @@ export function EstimateSection() {
         </div>
       </div>
     </section>
-  );
-}
-
-export function Packages() {
-  return (
-    <div className="packages">
-      {packages.map((item) => (
-        <article key={item.title} className={`package ${item.featured ? 'package--featured' : ''}`}>
-          {item.featured && <span className="package__badge">Популярно</span>}
-          <h3 className="package__title">{item.title}</h3>
-          <div className="package__price">{item.price}</div>
-          <ul className="checklist">
-            {item.features.map((feature) => <li key={feature}><Icon name="check" />{feature}</li>)}
-          </ul>
-          <a href={company.phoneHref} className={`btn ${item.featured ? 'btn--accent' : 'btn--primary'}`}>Заказать</a>
-        </article>
-      ))}
-    </div>
   );
 }
 

@@ -14,7 +14,7 @@ export const routes = [
   {
     path: '/prices',
     title: `Цены на услуги электрика в ${city} — прайс 2026 | ${company.name}`,
-    description: `Прайс на электромонтажные работы в ${city}: розетки, освещение, щитки, проводка под ключ. Выезд ${company.callOutPrice}. Фиксированная цена до начала работ.`,
+    description: 'Цены на электромонтажные работы: розетки и выключатели, освещение, прокладка кабеля, электрощиты, подключение бытовой техники, заземление и ремонтные работы.',
     priority: '0.9',
   },
   {
@@ -44,7 +44,7 @@ export const routes = [
   {
     path: '/contacts',
     title: `Контакты ${company.name} — электрик в ${city}`,
-    description: `Телефон ${company.phone}, ${company.hours.toLowerCase()}. Адрес: ${company.address}. Звоните — отвечу на вопросы и назову цену.`,
+    description: `Телефон ${company.phone}, ${company.hours.toLowerCase()}. Почта: ${company.email}. Звоните — отвечу на вопросы и назову цену.`,
     priority: '0.7',
   },
 ];
@@ -72,14 +72,6 @@ function business(siteUrl) {
     email: company.email,
     priceRange: company.priceRange,
     openingHours: company.openingHours,
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: company.streetAddress,
-      addressLocality: company.locality,
-      addressRegion: company.region,
-      postalCode: company.postalCode,
-      addressCountry: 'RU',
-    },
     areaServed: company.areaServed.map(({ type, name }) => ({ '@type': type, name })),
     hasOfferCatalog: {
       '@type': 'OfferCatalog',

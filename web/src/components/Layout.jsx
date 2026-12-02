@@ -21,7 +21,6 @@ function TopBar() {
   return (
     <div className="topbar">
       <div className="container topbar__inner">
-        <span><Icon name="pin" />{company.address}</span>
         <span><Icon name="clock" />{company.hours}</span>
         <a href={`mailto:${company.email}`}><Icon name="mail" />{company.email}</a>
       </div>

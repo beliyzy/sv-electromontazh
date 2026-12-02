@@ -6,7 +6,6 @@ export default function Contacts() {
   const items = [
     { icon: 'phone', label: 'Телефон', value: <a href={company.phoneHref}>{company.phone}</a> },
     { icon: 'mail', label: 'Email', value: <a href={`mailto:${company.email}`}>{company.email}</a> },
-    { icon: 'pin', label: 'Адрес', value: company.address },
     { icon: 'clock', label: 'Время работы', value: company.hours },
   ];
 
